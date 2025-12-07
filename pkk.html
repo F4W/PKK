@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKK</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="bg-animation"></div>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <div class="score-badge">
+        <i class="fas fa-trophy"></i>
+        <span id="current-score">0</span>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Ujian Online</h1>
+            <p>Mata Pelajaran: Kewirausahaan & Pemasaran</p>
+            <div class="header-decoration"></div>
+        </header>
+
+        <div id="quiz-container">
+            </div>
+    </div>
+
+    <div id="result-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-medal"></i> Hasil Ujian</h2>
+            </div>
+            <div class="modal-body">
+                <p>Kamu telah menyelesaikan semua soal!</p>
+                <div class="final-score">
+                    Skor Akhir: <span id="final-score-text">0</span>
+                </div>
+                <div id="grade-badge">Hebat!</div>
+            </div>
+            <button onclick="closeModal()">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
